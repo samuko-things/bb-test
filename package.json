@@ -6,6 +6,8 @@
   "description": "",
   "main": "index.js",
   "scripts": {
+    "eslint:lint": "eslint .",
+    "prettier:format": "prettier --write \"**/*.{mjs,ts,js,json,html,css,scss}\"",
     "dev": "npx @build-in-blocks/dev.build@1.0.4 dev:build",
     "build": "npx @build-in-blocks/dev.build@1.0.4 prod:build",
     "prepare": "npx @build-in-blocks/dev.setup@1.0.4 dev:husky:setup:git"
