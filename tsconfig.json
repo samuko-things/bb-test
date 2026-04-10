@@ -1,0 +1,10 @@
+{
+  "extends": "@build-in-blocks/dev.build/tsconfig.base.json",
+  "compilerOptions": {
+    "declarationDir": "./build",
+    "rootDir": "./app",
+    "checkJs": false,
+    "skipLibCheck": true
+  },
+  "include": ["app"]
+}

@@ -1,0 +1,21 @@
+{
+  "name": "bb-test",
+  "version": "1.0.0",
+  "type": "module",
+  "sideEffects": false,
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "dev": "npx @build-in-blocks/dev.build@1.0.4 dev:build",
+    "build": "npx @build-in-blocks/dev.build@1.0.4 prod:build",
+    "prepare": "npx @build-in-blocks/dev.setup@1.0.4 dev:husky:setup:git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@build-in-blocks/dev.build": "1.0.4",
+    "@build-in-blocks/dev.resources": "1.0.4",
+    "@build-in-blocks/dev.setup": "1.0.4"
+  }
+}
