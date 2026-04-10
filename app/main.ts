@@ -9,7 +9,7 @@ export const getAppInfo = async () => {
 
 const app = async () => {
   const appInfo = await getAppInfo();
-  console.log(appInfo, 'cool');
+  console.log(appInfo);
   console.log(`Running version ${appInfo.version} built on ${appInfo.buildDate}`);
 
   //-------------------------------------------------
